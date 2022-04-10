@@ -1,38 +1,39 @@
-== Overview ==
+= Overview =
 
 This CPU is intended to be used as an I/O Processor. The CPU can be used as a Microcontroller replacement in many applications. It implemented in an FPGA. It is useful for offloading polled I/O or replacing CPUs in small applications. The majority of these applications deal with 8-bit data and that's where this CPU excels.
 
-== Features Set ==
+= Features Set =
 
 * 16-bit CPU
-** Simple/consistent opcode bit fields
-*** Instructions are always only 16-bits wide
+* Simple/consistent [[IOP16 Opcodes|opcode bit fields]]
+** Instructions are always 16-bits wide
 ** 4-bit opcode
-*** Some sub-instructions allow more than 16 instructions
+*** Some "sub-instructions" allow more than 16 instructions
 ** 4-bit register field (shared with address/offset)
 ** 8-bit constant (shared with address/offset)
-* 12.5 MIPS (4 of 50 MHz FPGA clocks)
+* High enough Performance - 12.5 MIPS
+** 4 of 50 MHz FPGA clocks
 * [[IOP16 Register File|Register File]]
 ** 8 registers
 *** Reserved space in instruction set for up to 16 registers
 ** Registers are 8-bits
 
-== IOP16 Block Diagram ==
+= IOP16 Block Diagram =
 
 <img src="https://cdn.hackaday.io/images/4227861624281074683.PNG"></img>
 
-== Instruction Set ==
+= Instruction Set =
 
 * [[IOP16 Instructions Detail]]
 
-== Assembler ==
+= Assembler =
 
 * [[Assembler|Table driven Assembler]]
 ** Input comes from a CSV file
 ** Outputs .MIF and Listing files
 *** MIF (Memory Initialization File) is Altera ROM initialization File
 
-== Hardware Requirements ==
+= Hardware Requirements =
 
 * Targeted at an FPGA implementation
 ** The CPU could easily be run on pretty much any FPGA
@@ -42,7 +43,7 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 ** Requires a minimum 2 of 1K SRAM blocks (depends on program size)
 *** Trade-off - SRAM could be replaced with logic cells (in theory)
 
-=== Target Hardware ===
+== Target Hardware ==
 
 * The initial targeted hardware is the [https://www.aliexpress.com/item/33007471265.html?spm=a2g0o.store_pc_groupList.8148356.5.2f5a77a2912sNP QMTECH EP4CE15 FPGA card]
 ** This FPGA is inexpensive and powerful
@@ -54,7 +55,7 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 ** [https://github.com/douggilliland/FPGA_Cards/tree/master/QMTECH_CYCLONE_IV_STARTER_KIT QMTECH FPGA Files Reflector]
 * [https://www.aliexpress.com/item/33007471265.html?spm=a2g0o.store_pc_groupList.8148356.5.2f5a77a2912sNP QMTECH EP4CE15 FPGA card] - AliExpress page
 
-== Peripheral Support ==
+= Peripheral Support =
 
 * Extensive [[IOP16B Peripheral Support|Peripheral Support]]
 * 8-bit address (controls up to 256 peripherals)
@@ -62,11 +63,11 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 * Read strobe (a couple of clocks wide)
 * Write strobe (a couple of clocks wide)
 
-== Code Examples ==
+= Code Examples =
 
 * [[IOP16 Code Examples]]
 
-== External References ==
+= External References =
 
 * [https://hackaday.io/project/180452-small-cpu-in-vhdl Hackaday.io page].
 * [https://www.youtube.com/watch?v=ZtEJHF-pVU0&list=PLn__0BqzWEWNspQ0xkG5h-oSJ21EAet8H YouTube Video Series].
