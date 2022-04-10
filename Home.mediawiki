@@ -64,7 +64,7 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 
 == Code Examples ==
 
-* [https://github.com/douggilliland/Design_A_CPU/blob/main/CPU_Code/README.mediawiki IOP16 Code Examples]
+* [[IOP16 Code Examples]]
 
 == External References ==
 
