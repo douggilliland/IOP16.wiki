@@ -14,9 +14,14 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 * High enough Performance - 12.5 MIPS
 ** 4 of 50 MHz FPGA clocks
 * [[IOP16 Register File|Register File]]
-** 8 registers
-*** Reserved space in instruction set for up to 16 registers
+** 8 General Purpose registers
+** 3 constant value registers
 ** Registers are 8-bits
+* 12-bit of Program address (up to 4K instructions)
+* Return Stack
+** 0 (none)
+** 1 deep (does not use SRAM)
+** Optionally deeper as build option
 
 = IOP16 Block Diagram =
 
