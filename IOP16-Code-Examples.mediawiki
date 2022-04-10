@@ -14,7 +14,7 @@ Almost minimal design = CPU + Timer + LED
 === ANSI Terminal ===
 
 * [https://github.com/douggilliland/IOP16/tree/main/Higher_Level_Examples/ANSITerm2 ANSITerm2 FPGA]
-* [https://github.com/douggilliland/Design_A_CPU/tree/main/CPU_Code/Application_Code/ANSITerm03 ANSITerm03 Code]
+* [https://github.com/douggilliland/IOP16/tree/main/IOP16_Code/ANSITerm03 ANSITerm03 Code]
 * [https://hackaday.io/project/180415-ansi-terminal-in-an-fpga Hackaday ANSI Terminal in an FPGA]
 
 === Front Panel Loopback ===
