@@ -20,7 +20,7 @@ This is a guide to extending the [https://github.com/douggilliland/IOP16/tree/ma
 
 == Baseline Design ==
 
-Starts from [https://github.com/douggilliland/IOP16/tree/main/Higher_Level_Examples/TestIOP16_Minimal|minimal IOP example]
+Starts from [https://github.com/douggilliland/IOP16/tree/main/Higher_Level_Examples/TestIOP16_Minimal minimal IOP example]
 
 * Similar to [https://www.arduino.cc/en/pmwiki.php?n=Tutorial/Blink Arduino "Blink Sketch"] and uses the following resources
 ** Timer Unit - 1 second timer
