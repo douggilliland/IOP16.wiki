@@ -48,6 +48,14 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 ** Requires a minimum 2 of 1K SRAM blocks (depends on program size)
 *** Trade-off - SRAM could be replaced with logic cells (in theory)
 
+== Resources ==
+
+* Very small LUT/Memory footprint in FPGA
+* Uses 271 logic cells in an Altera EP4 FPGA
+* Uses 76 registers in an Altera EP4 FPGA
+* Requires a minimum 1 of 1K SRAM blocks (depends on program size)
+*** Trade-off - SRAM could be replaced with logic cells (in theory)
+
 == Target Hardware ==
 
 * The initial targeted hardware is the [https://www.aliexpress.com/item/33007471265.html?spm=a2g0o.store_pc_groupList.8148356.5.2f5a77a2912sNP QMTECH EP4CE15 FPGA card]
