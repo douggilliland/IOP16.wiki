@@ -23,7 +23,7 @@
 ** M6800 CPU
 ** 32KB internal SRAM
 ** MIKBUG ROM
-** Uses [[Front_Panel_For_8_Bit_Computers|Front Panel For 8 Bit Computers]] to read/write Dual Ported CPU memory
+** Uses [http://land-boards.com/blwiki/index.php?title=Front_Panel_For_8_Bit_Computers Front Panel For 8 Bit Computers] to read/write Dual Ported CPU memory
 ** Performs low-level I2C communications with Front Panel
 * Controle CPU Run/Halt state
 
