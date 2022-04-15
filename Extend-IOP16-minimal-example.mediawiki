@@ -1,6 +1,6 @@
 = Overview =
 
-This is a guide to extending the [https://github.com/douggilliland/IOP16/tree/main/Higher_Level_Examples/TestIOP16_Minimal minimal IOP example] by adding [[IOP16_Peripheral_Support|IOP16 Peripherals]] to the minimal design
+This is a guide to extending the [https://github.com/douggilliland/IOP16/tree/main/Higher_Level_Examples/TestIOP16_Minimal minimal IOP example] by adding [[IOP16B-Peripheral-Support|IOP16 Peripherals]] to the minimal design
 
 * This is not the same as [[Embed_IOP16|Embedding the IOP16 into another design]]
 * This guide requires general familiarity with [[IOP16_16-bit_I/O_CPU_Design|IOP16 16-bit I/O CPU Design]]
