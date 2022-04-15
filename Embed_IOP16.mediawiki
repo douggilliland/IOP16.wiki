@@ -1,7 +1,7 @@
 = Overview =
 
 * This is a guide to embedding the IOP16 into another design
-* This is not the same as [[Extend_IOP16_minimal_example|Extending IOP16 minimal example]]
+* This is not the same as [[Extend-IOP16-minimal-example|Extending IOP16 minimal example]]
 * This guide requires general familiarity with [[IOP16_16-bit_I/O_CPU_Design|IOP16 16-bit I/O CPU Design]]
 
 = Examples of Embedded IOP16 =
