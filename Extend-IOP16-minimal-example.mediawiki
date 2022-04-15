@@ -61,11 +61,11 @@ Start by building the [https://github.com/douggilliland/IOP16/tree/main/Higher_L
 * Open the Project file (TestIOP16B.qpf) in Quartus II
 * Relative path: ..\TestBuild\IOP16\Higher_Level_Examples\TestIOP16_Minimal
 
-[[file:IOP16_PortingGuide_Open-Project-File.PNG]]
+<img src="http://land-boards.com/blwiki/images/f/fc/IOP16_PortingGuide_Open-Project-File.PNG"></img>
 
 * Entities in Quartus should look like
 
-[[file:IOP16_PortingGuide_Entities.PNG]]
+<img src="http://land-boards.com/blwiki/images/6/68/IOP16_PortingGuide_Entities.PNG"></img>
 
 * Build FPGA (click the blue "Start Compilation arrow)
 
@@ -76,17 +76,17 @@ Start by building the [https://github.com/douggilliland/IOP16/tree/main/Higher_L
 ** Likely need to re-point to the ROM .MIF file since Quartus II sometimes "forgets"
 ** Double click on the IOP_ROM file
 
-[[file:IOP16_PortingGuide_Selecting_ROM_2.PNG]]
+<img src="http://land-boards.com/blwiki/images/c/c1/IOP16_PortingGuide_Selecting_ROM_2.PNG"></img>
 
 * Hit finish
 ** Check for error message
 
-[[file:IOP16_PortingGuide_ROM_Error.PNG]]
+<img src="http://land-boards.com/blwiki/images/7/77/IOP16_PortingGuide_ROM_Error.PNG"></img>
 
 * Re-point to the ROM file
 * Make sure to select .MIF file extension
 
-[[file:IOP16_PortingGuide_ROM_TestTimer.PNG]]
+<img src="http://land-boards.com/blwiki/images/d/d6/IOP16_PortingGuide_ROM_TestTimer.PNG"></img>
 
 == Build Again / Download ==
 
@@ -94,12 +94,12 @@ Start by building the [https://github.com/douggilliland/IOP16/tree/main/Higher_L
 * Should be no error messages
 * Result
 
-[[file:IOP16_PortingGuide_FirstBuildResults.PNG]]
+<img src="http://land-boards.com/blwiki/images/9/9a/IOP16_PortingGuide_FirstBuildResults.PNG"></img>
 
 * Download to FPGA
 * Make sure pointing to the right folder
 
-[[file:IOP16_PortingGuide_DownloadFPGA.PNG]]
+<img src="http://land-boards.com/blwiki/images/5/5e/IOP16_PortingGuide_DownloadFPGA.PNG"></img>
 
 * User LED should be blinking
 
@@ -107,15 +107,15 @@ Start by building the [https://github.com/douggilliland/IOP16/tree/main/Higher_L
 
 * Copy from folder ..\TestBuild\IOP16\Higher_Level_Examples\TestIOP16_Minimal
 
-[[file:IOP16_PortingGuide_CopyFrom.PNG]]
+<img src="http://land-boards.com/blwiki/images/d/d9/IOP16_PortingGuide_CopyFrom.PNG"></img>
 
 * Copy to folder ..\TestBuild\IOP16\Higher_Level_Examples\TestIOP16_UART_Loopback
 
-[[file:IOP16_PortingGuide_CopyTo.PNG]]
+<img src="http://land-boards.com/blwiki/images/f/f6/IOP16_PortingGuide_CopyTo.PNG"></img>
 
 * Build (as above)
 
-[[file:IOP16_PortingGuide_Open-UART_Project-File.PNG]]
+<img src="http://land-boards.com/blwiki/images/9/91/IOP16_PortingGuide_Open-UART_Project-File.PNG"></img>
 
 * Make sure to update ROM file (as above)
 * Make sure pointing to the right folder when downloading
