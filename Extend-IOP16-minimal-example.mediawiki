@@ -127,7 +127,7 @@ Start by building the [https://github.com/douggilliland/IOP16/tree/main/Higher_L
 
 == Select UART for example ==
 
-* This example will add [[IOP16_UART|UART peripheral]]
+* This example will add [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/UART/README.mediawiki UART] peripheral]]
 ** Will set up [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/UART/README.mediawiki UART] in loopback
 
 === Update Memory Map ===
@@ -144,11 +144,11 @@ Start by building the [https://github.com/douggilliland/IOP16/tree/main/Higher_L
 
 === Add UART files to project ===
 
-[[file:IOP16_PortingGuide_AddFiles.PNG]]
+<img src="http://land-boards.com/blwiki/images/4/47/IOP16_PortingGuide_AddFiles.PNG"></img>
 
 * Select VHDL files from \TestBuild\Design_A_CPU\Peripherals\UART folder
 
-[[file:IOP16_PortingGuide_AddUARTFiles.PNG]]
+<img src="http://land-boards.com/blwiki/images/9/93/IOP16_PortingGuide_AddUARTFiles.PNG"></img>
 
 === Add UART pins to top level entity pins list ===
 
@@ -562,16 +562,16 @@ IOP16: ENTITY work.cpu_001
 
 * Update (as above)
 
-[[file:IOP16_PortingGuide_Selecting_ROM_2.PNG]]
+<img src="http://land-boards.com/blwiki/images/c/c1/IOP16_PortingGuide_Selecting_ROM_2.PNG"></img>
 
 * Set path to new code
 * Make sure to set extension to .MIF
 
-[[file:IOP16_PortingGuide_Selecting_ROM_3.PNG]]
+<img src="http://land-boards.com/blwiki/images/1/1c/IOP16_PortingGuide_Selecting_ROM_3.PNG"></img>
 
 * Resources
 
-[[file:IOP16_PortingGuide_AppResources.PNG]]
+<img src="http://land-boards.com/blwiki/images/4/4b/IOP16_PortingGuide_AppResources.PNG"></img>
 
 = Test the build =
 
@@ -583,7 +583,7 @@ IOP16: ENTITY work.cpu_001
 * Chars will loopback on serial
 * LED will toggle on/off with each character
 
-[[file:IOP16_PortingGuide_puTTY_Cap.PNG]]
+<img src="http://land-boards.com/blwiki/images/4/46/IOP16_PortingGuide_puTTY_Cap.PNG"></img>
 
 == UART Loopback build ==
 
@@ -598,19 +598,19 @@ IOP16: ENTITY work.cpu_001
 * Right click on device Settings
 * Select .stp file
 
-[[file:IOP16_PortingGuide_SignalTapDebug01.PNG]]
+<img src="http://land-boards.com/blwiki/images/4/43/IOP16_PortingGuide_SignalTapDebug01.PNG"></img>
 
 * Select Tools, Signal Tap Logic Analyzer
 
-[[file:IOP16_PortingGuide_SignalTapDebug02.PNG]]
+<img src="http://land-boards.com/blwiki/images/0/0b/IOP16_PortingGuide_SignalTapDebug02.PNG"></img>
 
 * Add nodes
 
-[[file:IOP16_PortingGuide_SignalTapDebug03.PNG]]
+<img src="http://land-boards.com/blwiki/images/1/16/IOP16_PortingGuide_SignalTapDebug03.PNG"></img>
 
 # Compile
 # Download
 # Start capture
 # Press reset to trigger
 
-[[file:IOP16_PortingGuide_SignalTapDebug04.PNG]]
+<img src="http://land-boards.com/blwiki/images/f/f1/IOP16_PortingGuide_SignalTapDebug04.PNG"></img>
