@@ -123,12 +123,12 @@ Start by building the [https://github.com/douggilliland/IOP16/tree/main/Higher_L
 
 = Select Peripherals =
 
-* Pick from [[IOP16_Peripheral_Support|Supported peripherals list]]
+* Pick from [[IOP16B-Peripheral-Support|Supported peripherals list]]
 
 == Select UART for example ==
 
 * This example will add [[IOP16_UART|UART peripheral]]
-** Will set up [[IOP16_UART|UART]] in loopback
+** Will set up [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/UART/README.mediawiki UART] in loopback
 
 === Update Memory Map ===
 
