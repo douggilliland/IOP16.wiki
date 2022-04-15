@@ -40,8 +40,6 @@ Starts from [https://github.com/douggilliland/IOP16/tree/main/Higher_Level_Examp
 
 * Alternately you can download the two ZIP files from GitHub
 
-https://github.com/douggilliland/IOP16/tree/main/Higher_Level_Examples/TestIOP16_Minimal
-
 <img src="http://land-boards.com/blwiki/images/e/ed/IOP16_PortingGuide_Download-Zip-Files.PNG"></img>
 
 * Unzip these two folders into the same folder 
