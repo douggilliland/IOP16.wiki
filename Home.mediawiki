@@ -83,7 +83,7 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 = IOP16 Extending/Embedding Guide =
 
 * [[Extend IOP16 minimal example|Extend IOP16 minimal example by adding peripherals]]
-* [[Embed IOP16|Embed IOP16 into another design]]
+* [[Embed_IOP16|Embed IOP16 into another design]]
 
 = External References =
 
