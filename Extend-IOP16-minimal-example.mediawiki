@@ -298,7 +298,7 @@ IOP16: ENTITY work.cpu_001
 * Start from existing code example \TestBuild\IOP16\IOP16_Code\testTimer folder
 * Copy to \TestBuild\IOP16\IOP16_Code\UART_Loopback folder
 
-[[file:IOP16_PortingGuide_UARTLoopbackFolder.PNG]]
+<img src="http://land-boards.com/blwiki/images/8/86/IOP16_PortingGuide_UARTLoopbackFolder.PNG"></img>
 
 * Open UART_Loopback.csv in spreadsheet program (LibreOffice CALC, Excel, etc)
 
