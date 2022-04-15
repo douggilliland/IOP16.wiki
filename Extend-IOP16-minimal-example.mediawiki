@@ -3,7 +3,7 @@
 This is a guide to extending the [https://github.com/douggilliland/IOP16/tree/main/Higher_Level_Examples/TestIOP16_Minimal minimal IOP example] by adding [[IOP16B-Peripheral-Support|IOP16 Peripherals]] to the minimal design
 
 * This is not the same as [[Embed_IOP16|Embedding the IOP16 into another design]]
-* This guide requires general familiarity with [[IOP16_16-bit_I/O_CPU_Design|IOP16 16-bit I/O CPU Design]]
+* This guide requires general familiarity with [[https://github.com/douggilliland/IOP16/wiki IOP16 16-bit I/O CPU Design]]
 * This example does not cover porting to a different FPGA card
 ** Will need to adjust I/O pin assignments if a different FPGA is used
 
