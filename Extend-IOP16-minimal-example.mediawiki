@@ -44,15 +44,15 @@ Starts from [https://github.com/douggilliland/IOP16/tree/main/Higher_Level_Examp
 
 * Unzip these two folders into the same folder 
 
+<img src="http://land-boards.com/blwiki/images/c/c6/IOP16_PortingGuide_Unzipped-to-Folder.PNG"></img>
+
 * Rename the folders to remove the -main from the folder path
 
-[[file:IOP16_PortingGuide_Remove-main.PNG]]
+<img src="http://land-boards.com/blwiki/images/c/c4/IOP16_PortingGuide_Remove-main.PNG"></img>
 
 * Result
 
-<img src="http://land-boards.com/blwiki/images/c/c6/IOP16_PortingGuide_Unzipped-to-Folder.PNG"></img>
-
-[[file:IOP16_PortingGuide_BuildFolderStructure.PNG]]
+<img src="http://land-boards.com/blwiki/images/2/2f/IOP16_PortingGuide_BuildFolderStructure.PNG"></img>
 
 = Build Minimal Design =
 
