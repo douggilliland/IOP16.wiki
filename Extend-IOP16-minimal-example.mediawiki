@@ -46,13 +46,13 @@ https://github.com/douggilliland/IOP16/tree/main/Higher_Level_Examples/TestIOP16
 
 * Unzip these two folders into the same folder 
 
-<img src="http://land-boards.com/blwiki/images/c/c6/IOP16_PortingGuide_Unzipped-to-Folder.PNG"></img>
-
 * Rename the folders to remove the -main from the folder path
 
 [[file:IOP16_PortingGuide_Remove-main.PNG]]
 
 * Result
+
+<img src="http://land-boards.com/blwiki/images/c/c6/IOP16_PortingGuide_Unzipped-to-Folder.PNG"></img>
 
 [[file:IOP16_PortingGuide_BuildFolderStructure.PNG]]
 
