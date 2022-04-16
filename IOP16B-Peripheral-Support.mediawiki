@@ -9,7 +9,7 @@ Peripheral are adapted from [https://github.com/douggilliland/MultiComp MultiCom
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/I2C/README.mediawiki I2C]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/PS2KB/README.mediawiki PS/2 Keyboard]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/SDCARD/README.mediawiki SD Card]
-* [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/SPI/README.mediawikiSPI SPI]
+* [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/SPI/README.mediawiki SPI]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/SevenSegs/README.mediawiki Seven Segment 3//4/8 digit display]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/IOP16_Timer_Unit/README.mediawiki Timer Unit]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/UART/README.mediawiki UART]
