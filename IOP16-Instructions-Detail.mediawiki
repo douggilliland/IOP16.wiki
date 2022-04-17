@@ -31,6 +31,7 @@
 * The bottom 3-bits of the instruction have the count
 ** Count is set to 1
 ** Barrel shifter could be written to have other counts
+* Shift/rotate instruction do not set the Condition Code Z-bit
 
 === SLL - Shift Logical Left ===
 
