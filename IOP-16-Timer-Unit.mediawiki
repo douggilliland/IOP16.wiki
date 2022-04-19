@@ -1,5 +1,6 @@
-== Timer Unit ==
+= Timer Unit =
 
+* [https://github.com/douggilliland/IOP16/tree/main/IOP_Peripherals/IOP16_Timer_Unit VHDL Code]
 * Operates as a One-shot counter with single value
 * Count uS, mSec or secs (allows for different resolutions)
 * Write to count value starts timer
@@ -14,9 +15,9 @@ Address Value      Read/Write Data
                               0 = Done
 </pre>
 
-== Timer Unit Subroutines ==
+= Timer Unit Subroutines =
 
-=== Seconds Timer ===
+== Seconds Timer ==
 
 * Wait for seconds
 ** Pass number of seconds to wait in Reg0
@@ -30,7 +31,7 @@ WTLPSEC	IOR	0X01	0X04	READ TIMER
 	RTS			
 </pre>
 
-== Entity ==
+= Entity =
 
 <pre>
 -- ____________________________________________________________________________________
@@ -51,7 +52,7 @@ timerUnit : entity work.TimerUnit
 );
 </pre>
 
-== Resources (EP4CE15) ==
+= Resources (EP4CE15) =
 
 * Logic Cells: 89
 * Registers: 49
