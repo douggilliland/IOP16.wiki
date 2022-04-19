@@ -66,31 +66,36 @@
 == ALU Instruction ==
 
 * Logical and Mathematical instructions
+* Set Conditional Code Zero-bit
 
 === XRI - Exclusive-OR Register with Immediate Value ===
 
 * Exclusive-OR Register with immediate value
 * Store back into register
+* Set Conditional Code Zero-bit
 
 === ORI - Logical OR Register with Immediate Value ===
 
 * Logical OR Register with immediate value
 * Store back into register
+* Set Conditional Code Zero-bit
 
 === ARI - Logical AND Register with Immediate Value ===
 
 * Logical AND Register with immediate value
 * Store back into register
+* Set Conditional Code Zero-bit
 
 === ADI - Add Register with Immediate Value ===
 
 * Add Register with immediate value
 * Store back into register
+* Set Conditional Code Zero-bit
 
 === CMP - Compare Register with Immediate Value ===
 
 * Compare register with Immediate value
-* Set Conditional Code Register (CCR) bits
+* Set Conditional Code Zero-bit
 
 == Flow Control Instructions ==
 
