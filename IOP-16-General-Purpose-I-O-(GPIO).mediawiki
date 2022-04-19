@@ -1,6 +1,7 @@
 == General-purpose I/O ==
 
-From [https://github.com/nealcrook/multicomp6809/blob/master/multicomp/Components/GPIO/gpio.vhd Neal Crook's simple GPIO unit].
+* [https://github.com/douggilliland/IOP16/tree/main/IOP_Peripherals/GPIO VHDL Code]
+* From [https://github.com/nealcrook/multicomp6809/blob/master/multicomp/Components/GPIO/gpio.vhd Neal Crook's simple GPIO unit].
 
 * A simple GPIO unit for a 6809 multicomp. 
 ** Aims to provide a number of programmable I/O lines all accessed through an indirect mechanism using 2 locations in the processor address space.
