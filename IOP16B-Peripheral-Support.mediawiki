@@ -5,7 +5,7 @@ Peripheral are adapted from [https://github.com/douggilliland/MultiComp MultiCom
 * [[IOP-16 ANSI Display|ANSI Display]] (better)
 * [[IOP-16 Constants Unit|Constants Unit]] - ROM and counter for constants
 * [[IOP-16 General Purpose I/O (GPIO)|General Purpose I/O (GPIO)]]
-* [[IOP-16 I2C]]
+* [[IOP-16 I2C|I2C Interface]]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/I2C/README.mediawiki I2C]
 * [https://github.com/douggilliland/IOP16/tree/main/IOP_Peripherals/GPIO/OutLatch Output Latch]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/PS2KB/README.mediawiki PS/2 Keyboard]
