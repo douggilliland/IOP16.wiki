@@ -1,5 +1,6 @@
 == Seven Segment Displays ==
 
+* [https://github.com/douggilliland/IOP16/tree/main/IOP_Peripherals/SevenSegs VHDL Code]
 * Three versions
 ** 3 digits
 ** 4 digits
