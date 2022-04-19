@@ -11,7 +11,7 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 *** Some "sub-instructions" allow more than 16 instructions
 ** 4-bit register field (shared with address/offset)
 ** 8-bit constant (shared with address/offset)
-* High enough Performance - 12.5 MIPS
+* High enough [[IOP-16 Performance|Performance]] - 12.5 MIPS
 ** 4 of 50 MHz FPGA clocks
 * [[IOP16 Register File|Register File]]
 ** 8 General Purpose registers
