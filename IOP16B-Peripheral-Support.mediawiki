@@ -10,8 +10,8 @@ Peripheral are adapted from [https://github.com/douggilliland/MultiComp MultiCom
 * [[IOP-16 PS/2 Keyboard|PS/2 Keyboard]]
 * [[IOP-16 SD Card|SD Card]]
 * [[IOP-16 SPI|SPI Interface]]
-* [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/SPI/README.mediawiki SPI]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/SevenSegs/README.mediawiki Seven Segment 3/4/8 digit display]
+* [[IOP-16 Timer Unit|Timer Unit]]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/IOP16_Timer_Unit/README.mediawiki Timer Unit]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/UART/README.mediawiki UART]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/VGA/README.mediawiki VGA] (2nd ANSI Display)
