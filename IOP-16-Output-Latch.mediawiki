@@ -1,3 +1,21 @@
 <img src="http://land-boards.com/blwiki/images/e/e2/IOP-16_LEDs_P18125_720px.jpg"></img>
 
 * [https://github.com/douggilliland/IOP16/tree/main/IOP_Peripherals/GPIO/OutLatch VHDL Code]
+
+= Entity =
+
+* n generic is number of bits
+
+<pre>
+-- GPIO interfaces
+gpio3 <= w_gpio3;
+gpio3_IO : entity work.OutLatch
+generic map (n => 8)
+	port map (
+		dataIn		=> w_periphOut,
+		clock			=> i_clk,
+		load			=> w_wrGpio3,
+		clear			=> not w_resetClean_n,
+		latchOut		=> w_gpio3
+		);	
+</pre>
