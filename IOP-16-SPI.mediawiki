@@ -1,6 +1,7 @@
-== SPI Interface ==
+= SPI Interface =
 
-From https://github.com/jakubcabal
+* [https://github.com/douggilliland/IOP16/tree/main/IOP_Peripherals/SPI VHDL Code]
+* From [https://github.com/jakubcabal]
 
 <img src="http://land-boards.com/blwiki/images/7/73/SPI_VHDL_Docs.png"></img>
 
@@ -11,9 +12,9 @@ The [https://github.com/douggilliland/Design_A_CPU/blob/main/Peripherals/SPI/spi
 **The SPI master and SPI slave controllers support only SPI mode 0 (CPOL=0, CPHA=0)!**
 * The SPI master and SPI slave controllers were simulated and tested in hardware. 
 
-== SPI master ==
+= SPI master =
 
-=== Generics ===
+== Generics ==
 
 <pre>
 CLK_FREQ    : natural := 50e6; -- set system clock frequency in Hz
@@ -22,7 +23,7 @@ WORD_SIZE   : natural := 8;    -- size of transfer word in bits, must be power o
 SLAVE_COUNT : natural := 1     -- count of SPI slaves
 </pre>
 
-=== Ports ===
+== Ports ==
 
 <pre>
 CLK      : in  std_logic; -- system clock
@@ -43,15 +44,15 @@ DOUT     : out std_logic_vector(WORD_SIZE-1 downto 0); -- received data from SPI
 DOUT_VLD : out std_logic  -- when DOUT_VLD = 1, received data are valid
 </pre>
 
-== SPI slave ==
+= SPI slave =
 
-===  Generics ===
+== Generics ==
 
 <pre>
 WORD_SIZE : natural := 8; -- size of transfer word in bits, must be power of two
 </pre>
 
-=== Ports ===
+== Ports ==
 
 <pre>
 CLK      : in  std_logic; -- system clock
