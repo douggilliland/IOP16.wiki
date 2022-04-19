@@ -1,4 +1,4 @@
-= IOP-16 Stack =
+= IOP-16 Subroutine Address Stack =
 
 * Stack is used to keep track of return addresses for subroutines
 ** Stores to stack on JSR instruction
