@@ -20,7 +20,7 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 * 12-bit of Program address (up to 4K instructions)
 * [[Subroutine Address Stack]]
 ** 0 (none)
-** 1 deep (does not need SRAM)
+** 1 deep
 ** Optionally deeper as build option (uses SRAM)
 
 = IOP-16 Block Diagram =
