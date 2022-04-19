@@ -19,3 +19,9 @@ generic map (n => 8)
 		latchOut		=> w_gpio3
 		);	
 </pre>
+
+= Calling =
+
+<pre>
+LOOPOPT7A	IOW	Reg2,WR_GPIO3	// REG2 HAS VALUE TO WRITE
+</pre>
