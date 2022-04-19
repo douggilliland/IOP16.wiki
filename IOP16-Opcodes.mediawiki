@@ -1,3 +1,3 @@
 == Instruction Encoding ==
 
-<img src="https://raw.githubusercontent.com/douggilliland/Design_A_CPU/main/Docs/Opcodes.PNG"></img>
+<img src="http://land-boards.com/blwiki/images/6/6d/Opcodes.PNG"></img>
