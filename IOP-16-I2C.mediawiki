@@ -1,16 +1,17 @@
-== I2C Interface ==
+= I2C Interface =
 
+* [https://github.com/douggilliland/IOP16/tree/main/IOP_Peripherals/I2C VHDL code]
 * The I2C core provides register addresses that the CPU can read or written to
 ** Address 0 -> DATA (write/read) or SLAVE ADDRESS (write)  
 ** Address 1 -> Command/Status Register (write/read)
 
-=== Data Buffer (write/read) ===
+== Data Buffer (write/read) ==
 
 * bit 7-0	= Stores I2C read/write data, or
 * bit 7-1	= Holds the first seven address bits of the I2C slave device
 * bit 0	= I2C 1:read/0:write bit
 
-=== Command Register (write) ===
+== Command Register (write) ==
 
 * bit 7-2	= Reserved
 * bit 1-0
@@ -19,13 +20,13 @@
 ** 10: nSTART
 ** 11: STOP
 
-=== Status Register (read) ===
+== Status Register (read) ==
 
 * bit 7-2	= Reserved
 * bit 1 	= ERROR 	(I2C transaction error)
 * bit 0 	= BUSY 	(I2C bus busy)
 
-== Example (R32V2020) ==
+= Example (R32V2020) =
 
 <pre>
 ; Write 0x22 to IOCON register (not sequential operations)
