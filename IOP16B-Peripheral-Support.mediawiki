@@ -6,7 +6,6 @@ Peripheral are adapted from [https://github.com/douggilliland/MultiComp MultiCom
 * [https://github.com/douggilliland/IOP16/tree/main/IOP_Peripherals/Constants_ROM/README.mediawiki IOP16 Constants Unit] - ROM and counter for constants
 * [[IOP-16 Constants Unit]] - ROM and counter for constants
 * [[IOP-16 General Purpose I/O (GPIO)]]
-* [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/GPIO/README.mediawiki General Purpose I/O (GPIO)]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/I2C/README.mediawiki I2C]
 * [https://github.com/douggilliland/IOP16/tree/main/IOP_Peripherals/GPIO/OutLatch Output Latch]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/PS2KB/README.mediawiki PS/2 Keyboard]
