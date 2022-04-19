@@ -1,12 +1,14 @@
-== UART and Baud Rate Generator ==
+= UART and Baud Rate Generator =
 
-=== UART Programming Interface ===
+* [https://github.com/douggilliland/IOP16/tree/main/IOP_Peripherals/UART VHDL Code]
+
+== UART Programming Interface ==
 
 * Interface mimics ACIA software interface address/control/status contents
 ** [http://www.swtpc.com/mholley/Notebook/Hardware_ACIA.pdf ACIA datasheet]
 * Two addresses, Control/status and data access
 
-==== Status Register (Read) ====
+=== Status Register (Read) ===
 
 * Register Select = 0
 * Bits
@@ -18,7 +20,7 @@ d3 = CTS  = Clear to Send (0 = Clear to Send - ready to accept data - hardwired)
 d7 = IRQ  = Interrupt Request (1 = Interrupt present)
 </pre>
 
-====  Control Register (Write) ====
+===  Control Register (Write) ===
 
 * Register Select = 0
 * Bits
@@ -28,21 +30,21 @@ d6,d5 = TC = Transmitter Control (RTS = Transmitter Interrupt Enable/Disable)
 d7    = Interrupt Enable (1=enable interrupts)
 </pre>
 
-==== Data Register (Read/Write) ====
+=== Data Register (Read/Write) ===
 
 * Register Select = 1
 ** Read = Read data from the data register (not implemented due to kbd removal)
 ** Write = Write data to the data register
 
-=== Baud Rate Generator for buffered UART ===
+== Baud Rate Generator for buffered UART ==
 
 * Assumes 50 MHz clock
 * Pass Baud Rate in BAUD_RATE generic as integer value (300, 9600, 115,200)
 ** Legal values are 115200, 38400, 19200, 9600, 4800, 2400, 1200, 600, 300
 
-== Example Code ==
+= Example Code =
 
-=== Read from UART ===
+== Read from UART ==
 
 * Returns character in Reg1
 * Blocks until character is received
@@ -57,7 +59,7 @@ WTUARTRXRDY	IOR	0X00	0X08	READ UART STATUS
 	RTS			
 </pre>
 
-=== Write Code to UART ===
+== Write Code to UART ==
 
 * Pass character to write in Reg0
 * Destroys Reg1
@@ -73,11 +75,11 @@ WTUARTTXBSY	IOR	0X00	0X08	WRITE REG1 OUT UART
 	RTS			
 </pre>
 
-== UART and Baud Rate Generator VHDL Entities ==
+= UART and Baud Rate Generator VHDL Entities =
 
 * Code to add UART to the IOP16 top file
 
-=== Pins ===
+== Pins ==
 
 * Add to top level entity
 
@@ -90,7 +92,7 @@ rts1      : out std_logic;
 serSelect : in std_logic := '1';  -- Jumper with pullup in FPGA for selecting serial between ACIA (installed) and VDU (removed)
 </pre>
 
-=== Signals ===
+== Signals ==
 
 * Add signals to architecture section
 
@@ -108,7 +110,7 @@ serSelect : in std_logic := '1';  -- Jumper with pullup in FPGA for selecting se
   signal W_serialEn      		: std_logic;		-- 16x baud rate clock	
 </pre>
 
-=== UART Entity ===
+== UART Entity ==
 
 <pre>
 -- 6850 style UART
@@ -133,7 +135,7 @@ UART: entity work.bufferedUART
   );
 </pre>
 
-=== Baud Rate Generator Entity ===
+== Baud Rate Generator Entity ==
 
 <pre>
 -- ____________________________________________________________________________________
@@ -149,7 +151,7 @@ BaudRateGen : entity work.BaudRate6850
 );
 </pre>
 
-=== Add Code ===
+== Add Code ==
 
 <pre>
 -- Peripheral bus read mux
@@ -164,7 +166,7 @@ BaudRateGen : entity work.BaudRate6850
   w_rdUart <= '1' when ((w_periphAdr(7 downto 1)="0000100") and (w_periphRd = '1')) else '0';
 </pre>
 
-== FPGA Resources (EP4CE15) ==
+= FPGA Resources (EP4CE15) =
 
 * UART
 ** Logic Cells: 183
