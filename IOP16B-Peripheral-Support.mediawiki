@@ -8,7 +8,7 @@ Peripheral are adapted from [https://github.com/douggilliland/MultiComp MultiCom
 * [[IOP-16 I2C|I2C Interface]]
 * [[IOP-16 Output Latch|Output Latch]]
 * [[IOP-16 PS/2 Keyboard|PS/2 Keyboard]]
-* [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/PS2KB/README.mediawiki PS/2 Keyboard]
+* [[IOP-16 SD Card|SD Card]]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/SDCARD/README.mediawiki SD Card]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/SPI/README.mediawiki SPI]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/SevenSegs/README.mediawiki Seven Segment 3/4/8 digit display]
