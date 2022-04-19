@@ -2,7 +2,7 @@
 
 Peripheral are adapted from [https://github.com/douggilliland/MultiComp MultiComp] and other places.
 
-* [[ANSI Display|IOP-16 ANSI Display]] (better)
+* [[IOP-16 ANSI Display|ANSI Display]] (better)
 * [[IOP-16 Constants Unit]] - ROM and counter for constants
 * [[IOP-16 General Purpose I/O (GPIO)]]
 * [https://github.com/douggilliland/IOP16/blob/main/IOP_Peripherals/I2C/README.mediawiki I2C]
