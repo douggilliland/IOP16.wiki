@@ -23,7 +23,7 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 ** 1 deep (does not need SRAM)
 ** Optionally deeper as build option (uses SRAM)
 
-= IOP16 Block Diagram =
+= IOP-16 Block Diagram =
 
 <img src="https://cdn.hackaday.io/images/4227861624281074683.PNG"></img>
 
@@ -80,7 +80,7 @@ This CPU is intended to be used as an I/O Processor. The CPU can be used as a Mi
 
 * [[IOP16 Code Examples]]
 
-= IOP16 Extending/Embedding Guide =
+= IOP-16 Extending/Embedding Guide =
 
 * [[Extend IOP16 minimal example|Extend IOP16 minimal example by adding peripherals]]
 * [[Embed_IOP16|Embed IOP16 into another design]]
