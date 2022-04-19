@@ -3,6 +3,8 @@
 * FPGA clock = 50 MHz
 * High enough IOP-16 Performance - 12.5 MIPS
 ** 4 of 50 MHz FPGA clocks
+** 2-bit [https://github.com/douggilliland/IOP16/blob/main/IOP16_CPU/GreyCode.vhd Grey-code counter]
+*** Glitch-free operation
 
 == Peripheral Strobes ==
 
