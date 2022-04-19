@@ -1,8 +1,8 @@
 = IOP-16 Subroutine Address Stack =
 
 * Stack is used to keep track of return addresses for subroutines
-** Stores to stack on JSR instruction
-** Loads from stack with RTS instruction
+** Next address is stored to stack on JSR instruction
+** Return address is pulled from stack with RTS instruction
 * Last-In, First-Out (LIFO)
 ** [https://github.com/dominiksalvet/vhdl-collection/blob/master/rtl/lifo.vhdl VHDL code]
 * 12-bit width
