@@ -1,4 +1,4 @@
-== Constants ROM with Address Counter ==
+= Constants ROM with Address Counter =
 
 * [https://github.com/douggilliland/IOP16/tree/main/IOP_Peripherals/Constants_ROM VHDL code]
 * A Constants ROM can be used to store strings
@@ -12,21 +12,21 @@
 ** Loadable with start address
 ** Auto-increment address
 
-== Programming ==
+= Programming =
 
 * Single address from the IOP Peripheral spave
 * Load transfer start address (W)
 * Read Data (R)
 
-== Hook-up ==
+= Hook-up =
 
 * Add to Top Level VHDL code
 
-=== Pins ===
+== Pins ==
 
 * None - all internal
 
-=== Signals ===
+== Signals ==
 
 <pre>
 -- Decodes/Strobes
@@ -39,7 +39,7 @@
 signal w_ConstsData			:	std_logic_vector(7 downto 0);
 </pre>
 
-=== VHDL Instance ===
+== VHDL Instance ==
 
 * Add this entity instance code to the IOP16 top file
 
@@ -55,7 +55,7 @@ port map (
 );
 </pre>
 
-=== Hook-up Strobes/Read Mux ===
+== Hook-up Strobes/Read Mux ==
 
 * Strobes
 
@@ -76,7 +76,7 @@ port map (
 ...
 </pre>
 
-== Constants Compiler ==
+= Constants Compiler =
 
 * [https://github.com/douggilliland/IOP16/blob/main/IOP16_ASSEMBLER/pyAssemble_cpu_001.py Assembler] takes the Constants as an input file
 ** Python 3
@@ -88,7 +88,7 @@ port map (
 * Input file is CSV
 ** Header line - ['LABEL','STRING']
 
-=== Constants Subroutine ===
+== Constants Subroutine ==
 
 * Routine handles constants
 * Sets constants address
@@ -105,7 +105,7 @@ port map (
 034		0xD02F	JMP	PRSTR2		// LOOP UNTIL NULL TERM
 </pre>
 
-== Resources ==
+= Resources =
 
 * Logic Cells: 74
 * Registers: 46
