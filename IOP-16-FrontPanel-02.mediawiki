@@ -4,4 +4,4 @@
 
 * [http://land-boards.com/blwiki/index.php?title=Front_Panel_for_8_Bit_Computers_V2 Front Panel for 8-Bit Computers V2 Wiki page]
 * [https://github.com/douggilliland/IOP16/tree/main/IOP16_Code/FP01_LOOP4 FP01_LOOP4] - IOP16 code to control Front Panel
-* [https://hackaday.io/project/180199-8-bit-computer-front-panel Hackaday Front Panel]
+* [https://hackaday.io/project/180199-8-bit-computer-front-panel Hackaday Front Panel] - Build logs
