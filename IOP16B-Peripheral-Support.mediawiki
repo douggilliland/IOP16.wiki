@@ -4,6 +4,7 @@ Peripheral are adapted from [https://github.com/douggilliland/MultiComp MultiCom
 
 * [[IOP-16 ANSI Display|ANSI Display]] (better)
 * [[IOP-16 Constants Unit|Constants Unit]] - ROM and counter for constants
+* [[IOP-16 FrontPanel-02|FrontPanel-02]] - 32 LEDs, 32 Switches
 * [[IOP-16 General Purpose I/O (GPIO)|General Purpose I/O (GPIO)]]
 * [[IOP-16 I2C|I2C Interface]]
 * [[IOP-16 Output Latch|Output Latch]]
