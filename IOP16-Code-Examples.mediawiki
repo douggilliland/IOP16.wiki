@@ -7,7 +7,7 @@ Here are some Code and FPGA build example applications
 == Menu Driven Demo ==
 
 * [https://github.com/douggilliland/IOP16/tree/main/IOP16_Code/IOP16_Menu IOP16 Menu Software]
-* Runs on [https://github.com/douggilliland/IOP16/tree/main/Higher_Level_Examples/TestIOP16_Max_5CEFA2 MultiComp in a Box Build]
+* [https://github.com/douggilliland/IOP16/tree/main/Higher_Level_Examples/TestIOP16_Max_5CEFA2 VHDL code for MultiComp in a Box Build]
 * [http://land-boards.com/blwiki/index.php?title=Multicomp_in_a_Box#Front_Panel_I.2FO_Demo_Video MultiComp in a Box Wiki page]
 
 == Blink LED ==
