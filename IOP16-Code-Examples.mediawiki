@@ -4,6 +4,11 @@ Here are some Code and FPGA build example applications
 
 * [https://github.com/douggilliland/Design_A_CPU Design a CPU Base Code] - GitHub
 
+== Menu Driven Demo ==
+
+* [https://github.com/douggilliland/IOP16/tree/main/IOP16_Code/IOP16_Menu IOP16 Menu Software]
+* [https://github.com/douggilliland/IOP16/tree/main/Higher_Level_Examples/TestIOP16_Max_5CEFA2 Runs on MultiComp in a Box Build]
+
 == Blink LED ==
 
 Almost minimal design = CPU + Timer + LED
